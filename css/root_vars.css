@@ -26,6 +26,7 @@
   --code-font-regular: "Fantasque Sans Mono", monospace;
   --code-font-bold: "Fantasque Sans Mono", monospace;
   --default-font: "Fantasque Sans Mono", monospace;
+  --ticker-font: "Departure Mono", monospace;
   --sb-color-bg: var(--body-bg-color);
   --sb-color-accent: #5aaefb22;
   --sb-color-hover: linear-gradient(
