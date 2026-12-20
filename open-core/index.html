@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="../css/styles.css" type="text/css" />
+        <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="R3BL Open Core (ROC): pure Rust async TUI engine, PTY virtualization, async readline, and shared open-source libraries."
+        />
+        <title>Open Core — R3BL</title>
+        <!-- Google tag (gtag.js) -->
+        <script
+            async
+            src="https://www.googletagmanager.com/gtag/js?id=G-S26CKQS9Y4"
+        ></script>
+        <script>
+            window.dataLayer = window.dataLayer || []
+            function gtag() {
+                dataLayer.push(arguments)
+            }
+            gtag("js", new Date())
+
+            gtag("config", "G-S26CKQS9Y4")
+        </script>
+    </head>
+    <body>
+        <header class="header-container">
+            <div class="header-table">
+                <div class="header-flex-cell"><a href="../index.html">Home</a></div>
+                <div class="header-flex-cell"><a href="../products/index.html">Products</a></div>
+                <div class="header-flex-cell">
+                    <a href="index.html" aria-current="page">Open Core</a>
+                </div>
+                <div class="header-flex-cell"><a href="../education/index.html">Education</a></div>
+                <div class="header-flex-cell"><a href="../ethos/index.html">Our ethos</a></div>
+            </div>
+            <figure class="logo">
+                <a href="../index.html">
+                    <img src="../images/logo.svg" alt="R3BL home" />
+                </a>
+            </figure>
+        </header>
+
+        <main class="page-container">
+            <section class="page-header">
+                <h1><img class="section-icon" src="../images/icon-open-core.svg" alt="" /> Open Core</h1>
+                <p class="margin-bottom">
+                    <a
+                        target="_blank"
+                        href="https://github.com/r3bl-org/r3bl-open-core"
+                        ><code>ROC</code></a
+                    >
+                    is our Apache-2.0 Rust open-source monorepo (2.7M+ downloads on
+                    <a target="_blank" href="https://crates.io/users/nazmulidris"
+                        >crates.io</a
+                    >). It houses the foundational library powering both our
+                    open-source products and our upcoming closed-source products (see
+                    <a href="../products/index.html">Products</a>).
+                </p>
+            </section>
+
+            <section id="open-source-libraries">
+                <h2 class="section-heading">Core library</h2>
+                <article class="product-card product-card--split">
+                    <div class="product-card-body">
+                        <div class="product-card-header product-card-header--with-icon">
+                            <img
+                                class="product-card-icon"
+                                src="../images/crate.png"
+                                alt=""
+                            />
+                            <div class="product-card-title">
+                                <h3><code>r3bl_tui</code></h3>
+                                <span class="badge badge-open-source"
+                                    >Open source &middot; Rust library</span
+                                >
+                            </div>
+                        </div>
+                        <p>
+                            Strictly type-safe async Rust TUI framework spanning
+                            <code>readline_async</code>, inline <code>choose</code>
+                            dialogs, full-screen reactive TUIs with a Markdown editor, and
+                            in-memory PTY multiplexing &amp; VTE.
+                        </p>
+                        <div class="product-card-links">
+                            <a
+                                target="_blank"
+                                href="https://crates.io/crates/r3bl_tui"
+                                >crates.io</a
+                            >
+                            <a
+                                target="_blank"
+                                href="https://github.com/r3bl-org/r3bl-open-core/tree/main/tui"
+                                >GitHub</a
+                            >
+                            <code class="cta-cmd">cargo add r3bl_tui</code>
+                        </div>
+                    </div>
+
+                    <img
+                        src="https://user-images.githubusercontent.com/2966499/233799311-210b887e-0aa6-470a-bcea-ee8e0e3eb019.gif"
+                        alt="Examples built with the r3bl_tui engine"
+                        class="demo-gif"
+                    />
+                </article>
+            </section>
+
+            <section id="primary-use-cases">
+                <h2 class="section-heading">Primary use cases</h2>
+                <div class="product-grid">
+                    <article class="product-card">
+                        <h3>🤖 AI/LLM coding agents &amp; execution harnesses</h3>
+                        <p>
+                            Pure Rust PTY orchestration, zero-latency ANSI input decoding,
+                            deterministic process lifecycles, flicker-free diff rendering,
+                            and minimal memory overhead for heavy, long-running tools in
+                            sandboxed environments.
+                        </p>
+                    </article>
+
+                    <article class="product-card">
+                        <h3>☁️ DevOps &amp; cloud workflows</h3>
+                        <p>
+                            In-memory virtual terminal emulation, virtual tabs, 2D
+                            horizontal panning across wide logs, and double-buffered diff
+                            rendering that stays lag-free over high-latency SSH.
+                        </p>
+                    </article>
+
+                    <article class="product-card">
+                        <h3>📝 Interactive document &amp; Markdown workflows</h3>
+                        <p>
+                            Rich editing, syntax highlighting, and real-time code block
+                            execution directly inside terminal Markdown documents.
+                        </p>
+                    </article>
+
+                    <article class="product-card">
+                        <h3>🛠️ Developer productivity infrastructure</h3>
+                        <p>
+                            Composable terminal tooling that streamlines everyday CLI
+                            workflows, captures knowledge, and eliminates friction.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="four-pillars">
+                <h2 class="section-heading">The Four Pillars</h2>
+                <div class="product-grid margin-bottom">
+                    <article class="product-card">
+                        <h3>📟 Async CLI &amp; REPL (<code>readline_async</code>)</h3>
+                        <p>
+                            Non-blocking, interruptible line editor allowing concurrent
+                            spinners and background tasks to print output without freezing
+                            input.
+                        </p>
+                    </article>
+
+                    <article class="product-card">
+                        <h3>📑 Inline / Partial TUI (<code>choose</code>)</h3>
+                        <p>
+                            Interactive multi-select dialogs in raw mode without
+                            full-screen takeover or scrollback disruption.
+                        </p>
+                    </article>
+
+                    <article class="product-card">
+                        <h3>🖥️ Full-Screen TUI</h3>
+                        <p>
+                            Elm/React inspired state management, CSS/Flexbox layout,
+                            declarative macros, and a Markdown editor with custom parser,
+                            syntax highlighting, and zero-copy gap buffer.
+                        </p>
+                    </article>
+
+                    <article class="product-card">
+                        <h3>🔀 PTY Multiplexing &amp; VTE</h3>
+                        <p>
+                            In-memory virtual terminal emulation, deterministic subprocess
+                            lifecycles, and headless automated PTY testing.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contribute">
+                <div class="border-container">
+                    <h3 class="margin-bottom">Ways to contribute</h3>
+                    <p>
+                        Star or share
+                        <a
+                            target="_blank"
+                            href="https://github.com/r3bl-org/r3bl-open-core"
+                            >ROC on GitHub</a
+                        >, spread the word about our APIs and tools, and subscribe to our
+                        <a
+                            target="_blank"
+                            href="https://www.youtube.com/@developerlifecom"
+                            >YouTube channel</a
+                        >.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer id="footer">
+            <img src="../images/logo.svg" width="35" alt="R3BL logo" />
+        </footer>
+        <script src="../index.js"></script>
+    </body>
+</html>

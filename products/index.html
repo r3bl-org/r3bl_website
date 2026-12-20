@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="../css/styles.css" type="text/css" />
+        <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="R3BL developer products: open-source CLI/TUI tools, MCP servers, IDE/browser extensions, and upcoming local-first closed-source products."
+        />
+        <title>Products — R3BL</title>
+        <!-- Google tag (gtag.js) -->
+        <script
+            async
+            src="https://www.googletagmanager.com/gtag/js?id=G-S26CKQS9Y4"
+        ></script>
+        <script>
+            window.dataLayer = window.dataLayer || []
+            function gtag() {
+                dataLayer.push(arguments)
+            }
+            gtag("js", new Date())
+
+            gtag("config", "G-S26CKQS9Y4")
+        </script>
+    </head>
+    <body>
+        <header class="header-container">
+            <div class="header-table">
+                <div class="header-flex-cell"><a href="../index.html">Home</a></div>
+                <div class="header-flex-cell">
+                    <a href="index.html" aria-current="page">Products</a>
+                </div>
+                <div class="header-flex-cell"><a href="../open-core/index.html">Open Core</a></div>
+                <div class="header-flex-cell"><a href="../education/index.html">Education</a></div>
+                <div class="header-flex-cell"><a href="../ethos/index.html">Our ethos</a></div>
+            </div>
+            <figure class="logo">
+                <a href="../index.html">
+                    <img src="../images/logo.svg" alt="R3BL home" />
+                </a>
+            </figure>
+        </header>
+
+        <main class="page-container">
+            <section class="page-header">
+                <h1><img class="section-icon" src="../images/icon-products.svg" alt="" /> Products</h1>
+                <div class="essay-column">
+                    <p class="margin-bottom">
+                        Our mission is to elevate the UX for developer products and make
+                        developers who use them happier and more productive in their daily
+                        lives. After all, developers are users too
+                        <span class="emoji">❤️</span>.
+                    </p>
+                    <p class="margin-bottom">
+                        Despite the massive rise of autonomous coding agents and remote
+                        SSH / VM workflows,
+                        <a
+                            target="_blank"
+                            href="https://developerlife.com/2024/08/20/tty-linux-async-rust/"
+                            >terminal</a
+                        >
+                        UI and foundational primitives have largely stagnated since the
+                        1990s. We are reimagining the terminal to bring rich,
+                        human-centered UX and headless virtualization to local-first and
+                        remote SSH workflows.
+                    </p>
+                    <p class="margin-bottom">
+                        Our apps are built on top of our open-source Rust foundation (<a
+                            href="../open-core/index.html"
+                            >Open Core / ROC</a
+                        >), with a focus on preserving
+                        <span class="gradient-text gradient-gold-purple"
+                            >data sovereignty, privacy, and local-first computing</span
+                        >, while enhancing
+                        <span class="gradient-text gradient-teal-green"
+                            >developer productivity</span
+                        >,
+                        <span class="gradient-text gradient-green-chartreuse"
+                            >knowledge capture &amp; sharing</span
+                        >, and
+                        <span class="gradient-text gradient-gold-orange"
+                            >workflow management</span
+                        >.
+                    </p>
+                </div>
+            </section>
+
+            <section id="open-source-products">
+                <h2 class="section-heading">Open-source products</h2>
+                <div class="product-grid">
+                    <article class="product-card">
+                        <div class="product-card-header product-card-header--with-icon">
+                            <img
+                                class="product-card-icon"
+                                src="../images/vscode-extensions.svg"
+                                alt=""
+                            />
+                            <div class="product-card-title">
+                                <h3>R3BL Development Pack</h3>
+                                <span class="badge badge-open-source"
+                                    >Open source &middot; IDE extension</span
+                                >
+                            </div>
+                        </div>
+                        <p>
+                            Extension pack for Rust in VS Code, VSCodium, and Antigravity
+                            IDE — bundling <code>rust-analyzer</code>, our theme, semantic
+                            highlighting, fuzzy search, task management, and workflow
+                            tooling. Available on VS Code Marketplace and Open VSX.
+                        </p>
+                        <div class="product-card-links">
+                            <a
+                                target="_blank"
+                                href="https://marketplace.visualstudio.com/items?itemName=R3BL.r3bl-extension-pack"
+                                >Marketplace</a
+                            >
+                            <a
+                                target="_blank"
+                                href="https://open-vsx.org/extension/R3BL/r3bl-extension-pack"
+                                >Open VSX</a
+                            >
+                            <a
+                                target="_blank"
+                                href="https://github.com/r3bl-org/r3bl-vscode-extensions#r3bl-vscode-extensions"
+                                >GitHub</a
+                            >
+                            <code class="cta-cmd">code --install-extension R3BL.r3bl-extension-pack</code>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card-header product-card-header--with-icon">
+                            <img
+                                class="product-card-icon"
+                                src="../images/crate.png"
+                                alt=""
+                            />
+                            <div class="product-card-title">
+                                <h3><code>r3bl-rust-analyzer-mcp-server</code></h3>
+                                <span class="badge badge-open-source"
+                                    >Open source &middot; MCP server</span
+                                >
+                            </div>
+                        </div>
+                        <p>
+                            Model Context Protocol (MCP) server for
+                            <code>rust-analyzer</code>. Uses pure Rust std threads to
+                            give AI coding agents fast AST navigation, hover, definitions,
+                            code actions, and compiler diagnostics.
+                        </p>
+                        <div class="product-card-links">
+                            <a
+                                target="_blank"
+                                href="https://crates.io/crates/r3bl-rust-analyzer-mcp-server"
+                                >crates.io</a
+                            >
+                            <code class="cta-cmd">cargo install r3bl-rust-analyzer-mcp-server</code>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card-header product-card-header--with-icon">
+                            <img
+                                class="product-card-icon"
+                                src="../images/crate.png"
+                                alt=""
+                            />
+                            <div class="product-card-title">
+                                <h3><code>r3bl-build-infra</code></h3>
+                                <span class="badge badge-open-source"
+                                    >Open source &middot; Rust dev tool</span
+                                >
+                            </div>
+                        </div>
+                        <p>
+                            Developer utilities for Rust workspaces. Includes
+                            <code>cargo-rustdoc-fmt</code>, a lossless CST-based rustdoc
+                            formatter for Markdown tables, reference-style links, and code
+                            fences.
+                        </p>
+                        <div class="product-card-links">
+                            <a
+                                target="_blank"
+                                href="https://crates.io/crates/r3bl-build-infra"
+                                >crates.io</a
+                            >
+                            <code class="cta-cmd">cargo install r3bl-build-infra</code>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-card-header product-card-header--with-icon">
+                            <img
+                                class="product-card-icon"
+                                src="../images/r3bl-shortlink.svg"
+                                alt=""
+                            />
+                            <div class="product-card-title">
+                                <h3>R3BL Shortlink</h3>
+                                <span class="badge badge-open-source"
+                                    >Open source &middot; Browser extension</span
+                                >
+                            </div>
+                        </div>
+                        <p>
+                            Browser extension built with TypeScript and React for fast
+                            custom shortlink workflows. Available for Chrome, Brave, Edge,
+                            Arc, and Firefox.
+                        </p>
+                        <div class="product-card-links">
+                            <a
+                                target="_blank"
+                                href="https://chromewebstore.google.com/detail/r3bl-shortlink/ffhfkgcfbjoadmhdmdcmigopbfkddial"
+                                >Chrome Web Store</a
+                            >
+                            <a
+                                target="_blank"
+                                href="https://addons.mozilla.org/en-US/firefox/addon/r3bl-shortlink/"
+                                >Firefox Add-ons</a
+                            >
+                            <a
+                                target="_blank"
+                                href="https://github.com/r3bl-org/r3bl-shortlink#r3bl-shortlink---a-browser-extension-written-in-typescript-and-react"
+                                >GitHub</a
+                            >
+                        </div>
+                    </article>
+                </div>
+
+                <article class="product-card product-card--split">
+                    <div class="product-card-body">
+                        <div class="product-card-header product-card-header--with-icon">
+                            <img
+                                class="product-card-icon"
+                                src="../images/r3bl-apps.svg"
+                                alt=""
+                            />
+                            <div class="product-card-title">
+                                <h3><code>r3bl-cmdr</code></h3>
+                                <span class="badge badge-open-source"
+                                    >Open source &middot; Rust TUI apps</span
+                                >
+                            </div>
+                        </div>
+                        <p>
+                            Async CLI and TUI productivity suite built on
+                            <code>r3bl_tui</code>. Includes <strong>edi</strong>
+                            (Markdown editor), <strong>giti</strong> (interactive git
+                            assistant), and <strong>env-source</strong> (cross-platform
+                            shell environment loader for POSIX sh, Fish, PowerShell, and
+                            cmd.exe).
+                        </p>
+                        <div class="product-card-links">
+                            <a
+                                target="_blank"
+                                href="https://crates.io/crates/r3bl-cmdr"
+                                >crates.io</a
+                            >
+                            <a
+                                target="_blank"
+                                href="https://github.com/r3bl-org/r3bl-open-core/tree/main/cmdr#installation"
+                                >GitHub</a
+                            >
+                            <code class="cta-cmd">cargo install r3bl-cmdr</code>
+                        </div>
+                    </div>
+
+                    <img
+                        src="https://user-images.githubusercontent.com/2966499/234949476-98ad595a-3b72-497f-8056-84b6acda80e2.gif"
+                        alt="Preview of r3bl-cmdr edi and giti UI"
+                        class="demo-gif"
+                    />
+                </article>
+            </section>
+
+            <section id="closed-source-products">
+                <h2 class="section-heading">Closed-source products</h2>
+                <div class="product-grid">
+                    <article class="product-card product-card--coming-soon">
+                        <div class="product-card-header">
+                            <h3>In the works</h3>
+                            <span class="badge badge-upcoming">Coming soon</span>
+                        </div>
+                        <p>
+                            Built on top of our open-source Rust foundation, we're
+                            crafting closed-source products for terminal workflows,
+                            local-first knowledge management, everyday desktop and laptop
+                            maintenance, and personal media archiving and conversion. Some
+                            will be free and some sold with perpetual licensing, all with
+                            no ad tracking and no SaaS lock-in.
+                        </p>
+                        <div class="product-card-links">
+                            <a href="../ethos/index.html">Our business model &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer id="footer">
+            <img src="../images/logo.svg" width="35" alt="R3BL logo" />
+        </footer>
+        <script src="../index.js"></script>
+    </body>
+</html>
