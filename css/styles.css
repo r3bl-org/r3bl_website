@@ -144,7 +144,7 @@ Header styling
   flex-shrink: 0;
   width: 54px;
   height: 54px;
-  border-radius: 0 0 4px 4px;
+  border-radius: 16.5%;
   box-shadow: -1px 4px 81px -2px rgba(173, 49, 230, 0.17);
   -webkit-box-shadow: -1px 4px 81px -2px rgba(173, 49, 230, 0.17);
   -moz-box-shadow: -1px 4px 81px -2px rgba(173, 49, 230, 0.17);
