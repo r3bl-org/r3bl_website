@@ -162,6 +162,7 @@ Header styling
 }
 
 .ticker-box {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -178,7 +179,6 @@ Header styling
 }
 
 .ticker-line {
-  position: relative;
   display: inline-block;
   font-family: var(--ticker-font);
   font-size: 1.05em;
@@ -192,13 +192,18 @@ Header styling
   cursor: help;
 }
 
+.ticker-box:not(.ticker-box--complete) .ticker-tooltip {
+  display: none;
+}
+
 .ticker-tooltip {
   position: absolute;
-  top: calc(100% + 8px);
+  top: calc(100% + 4px);
   left: 0;
   z-index: 20;
+  box-sizing: border-box;
   width: max-content;
-  max-width: calc(100vw - 2 * var(--page-margin-small));
+  max-width: 100%;
   padding: 12px 16px;
   background-color: rgba(20, 22, 32, 0.96);
   border: 1px solid rgba(173, 49, 230, 0.45);
@@ -224,10 +229,10 @@ Header styling
 .ticker-tooltip::before {
   content: "";
   position: absolute;
-  top: -10px;
+  top: -12px;
   left: 0;
   right: 0;
-  height: 10px;
+  height: 12px;
 }
 
 .ticker-box--complete .ticker-line:hover .ticker-tooltip,
@@ -732,10 +737,12 @@ p .emoji {
 }
 
 .product-card-header--with-icon {
-  flex-wrap: nowrap;
-  justify-content: flex-start;
-  align-items: flex-start;
-  gap: 14px;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  justify-content: stretch;
+  align-items: center;
+  column-gap: 14px;
+  row-gap: 10px;
 }
 
 .product-card-icon {
@@ -746,12 +753,9 @@ p .emoji {
   margin: 0;
 }
 
-.product-card-title {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 6px;
-  min-width: 0;
+.product-card-header--with-icon .badge {
+  grid-column: 1 / -1;
+  justify-self: start;
 }
 
 .product-card-header h3 {
@@ -816,6 +820,8 @@ p .emoji {
 /* Matched to developerlife.com .featured-cta-badge */
 .badge {
   display: inline-block;
+  box-sizing: border-box;
+  text-align: center;
   font-family: var(--code-font-regular);
   font-size: 0.68rem;
   font-weight: 600;
