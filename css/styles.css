@@ -763,7 +763,7 @@ p .emoji {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   margin-top: auto;
   padding-top: 8px;
 }
@@ -772,7 +772,7 @@ p .emoji {
 .product-card-links a {
   display: inline-flex;
   align-items: center;
-  padding: 6px 14px;
+  padding: 6px 11px;
   border-radius: 6px;
   background: rgba(255, 255, 255, 0.12);
   background-image: none;
@@ -804,7 +804,7 @@ p .emoji {
 .cta-cmd {
   font-family: var(--code-font-regular);
   font-size: 0.85rem;
-  padding: 5px 10px;
+  padding: 5px 8px;
   border-radius: 6px;
   background-color: rgba(0, 0, 0, 0.35);
   border: 1px solid rgba(255, 255, 255, 0.12);
