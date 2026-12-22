@@ -5,7 +5,7 @@ newNode.appendChild(document.createTextNode(`Copyright ©R3BL ${new Date().getFu
 footer.appendChild(newNode);
 
 // Values ticker animation:
-//   Phase 1 — Centered word-by-word cycle (12.5 s total, ~76.8 WPM avg).
+//   Phase 1 — Centered word-by-word cycle (15 s total, 76 WPM avg).
 //   Phase 2 — Left-aligned "> " prompt typing finalSentence char-by-char.
 //   Phase 3 — Hover tooltip enabled once typing finishes (.ticker-box--complete).
 //
@@ -34,6 +34,9 @@ if (tickerEl && !prefersReducedMotion) {
         'Choice',
         'over',
         'social algorithms.',
+        'Meaning',
+        'over',
+        'metrics.',
         'Autonomy',
         'over',
         'autocracy.',
