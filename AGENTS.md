@@ -10,9 +10,31 @@ context.
 ## Commit Guidelines
 
 When creating commits, use simple commit messages without agent attribution. Do not add:
+
 - The robot emoji line
 - The "Generated with ..." link
 - The "Co-Authored-By" line
+
+## Static Web-Font Workflow (`fonts-manifest.jsonc` → `css/custom_fonts.css`)
+
+- `css/custom_fonts.css` is **generated** (sync inline base64 subsets with
+  `font-display: block` + strictly disjoint external full `.woff2` fallback with
+  `font-display: swap`). **Do not hand-edit `css/custom_fonts.css`.**
+- Normal HTML/CSS/JS content edits require **no font build step** (generated
+  `css/custom_fonts.css` and `fonts/*.woff2` are committed statically).
+- `build-web-fonts.py` is **not** committed in this repository. Public/standalone
+  download:
+  `https://github.com/r3bl-org/r3bl-patched-fonts/releases/latest/download/build-web-fonts.py`.
+- **R3BL fleet invocation** (from `~/scripts/fonts/web/build-web-fonts.py`, wrapped by
+  `~/scripts/fish/commands/utils/web-fonts.fish`):
+    - `web-fonts --verify` (or `--verify --strict`) — `<0.5s` missing-glyph, disjoint
+      `unicode-range`, and SHA-256 verification.
+    - `web-fonts --build` — re-subset committed `fonts/*.woff2` after adding a glyph
+      outside the Full Dev/Terminal baseline.
+    - `web-fonts --pull` — download latest `*-web.zip` from `r3bl-org/r3bl-patched-fonts`
+      (`latest`), refresh `fonts/*.woff2`, and rebuild + verify.
+    - `web-fonts --sync-sources` — offline local sync from `~/.local/share/fonts/` via
+      `woff2_compress`, then rebuild + verify.
 
 ## Output & Context Discipline
 

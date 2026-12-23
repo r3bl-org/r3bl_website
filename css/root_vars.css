@@ -23,9 +23,9 @@
   --page-margin-small: 15px;
   --page-margin-mid: 30px;
   --page-margin-large: 52px;
-  --code-font-regular: "Fantasque Sans Mono", monospace;
-  --code-font-bold: "Fantasque Sans Mono", monospace;
-  --default-font: "Fantasque Sans Mono", monospace;
+  --code-font-regular: "Fantasque Sans Nerd Font R3BL", monospace;
+  --code-font-bold: "Fantasque Sans Nerd Font R3BL", monospace;
+  --default-font: "Fantasque Sans Nerd Font R3BL", monospace;
   --ticker-font: "Departure Mono", monospace;
   --sb-color-bg: var(--body-bg-color);
   --sb-color-accent: #5aaefb22;

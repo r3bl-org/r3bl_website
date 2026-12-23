@@ -2,7 +2,12 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
+        <link rel="stylesheet" href="../css/custom_fonts.css" type="text/css" />
+        <link rel="stylesheet" href="../css/root_vars.css" type="text/css" />
+        <link rel="stylesheet" href="../css/reset.css" type="text/css" />
         <link rel="stylesheet" href="../css/styles.css" type="text/css" />
+        <link rel="stylesheet" href="../css/scrollbar.css" type="text/css" />
+        <link rel="stylesheet" href="../css/icon_sizes.css" type="text/css" />
         <link rel="icon" href="../favicon.ico" sizes="48x48" />
         <link
             rel="icon"
@@ -34,12 +39,18 @@
         <header class="header-container">
             <div class="header-table">
                 <div class="header-flex-cell"><a href="../index.html">Home</a></div>
-                <div class="header-flex-cell"><a href="../products/index.html">Products</a></div>
+                <div class="header-flex-cell">
+                    <a href="../products/index.html">Products</a>
+                </div>
                 <div class="header-flex-cell">
                     <a href="index.html" aria-current="page">Open Core</a>
                 </div>
-                <div class="header-flex-cell"><a href="../education/index.html">Education</a></div>
-                <div class="header-flex-cell"><a href="../ethos/index.html">Our ethos</a></div>
+                <div class="header-flex-cell">
+                    <a href="../education/index.html">Education</a>
+                </div>
+                <div class="header-flex-cell">
+                    <a href="../ethos/index.html">Our ethos</a>
+                </div>
             </div>
             <figure class="logo">
                 <a href="../index.html">
@@ -53,18 +64,19 @@
 
         <main class="page-container">
             <section class="page-header">
-                <h1><img class="section-icon" src="../images/icon-open-core.svg" alt="" /> Open Core</h1>
+                <h1>
+                    <img class="section-icon" src="../images/icon-open-core.svg" alt="" />
+                    Open Core
+                </h1>
                 <p class="margin-bottom">
-                    <a
-                        target="_blank"
-                        href="https://github.com/r3bl-org/r3bl-open-core"
+                    <a target="_blank" href="https://github.com/r3bl-org/r3bl-open-core"
                         ><code>ROC</code></a
                     >
                     is our Apache-2.0 Rust open-source monorepo (2.7M+ downloads on
                     <a target="_blank" href="https://crates.io/users/nazmulidris"
                         >crates.io</a
-                    >). It houses the foundational library powering both our
-                    open-source products and our upcoming closed-source products (see
+                    >). It houses the foundational library powering both our open-source
+                    products and our upcoming closed-source products (see
                     <a href="../products/index.html">Products</a>).
                 </p>
             </section>
@@ -91,9 +103,7 @@
                             in-memory PTY multiplexing &amp; VTE.
                         </p>
                         <div class="product-card-links">
-                            <a
-                                target="_blank"
-                                href="https://crates.io/crates/r3bl_tui"
+                            <a target="_blank" href="https://crates.io/crates/r3bl_tui"
                                 >crates.io</a
                             >
                             <a

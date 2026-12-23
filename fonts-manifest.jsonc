@@ -1,0 +1,70 @@
+{
+  // ============================================================================
+  // r3bl.com Web Font Manifest
+  // ============================================================================
+  // Consumed by build-web-fonts.py (NOT committed in this repo — published at
+  // https://github.com/r3bl-org/r3bl-patched-fonts/releases/latest/download/build-web-fonts.py
+  // and wrapped locally on R3BL fleet hosts via `web-fonts`).
+  //
+  // Normal content edits require NO font build step unless `web-fonts --verify`
+  // reports a newly added glyph outside the Full Dev/Terminal + site subset.
+  // ============================================================================
+
+  "output_css": "css/custom_fonts.css",
+  "baseline_preset": "full-dev-terminal",
+  "layout_features": "calt,liga,dlig,kern,ccmp",
+  "content_globs": [
+    "*.html",
+    "*/index.html",
+    "index.js",
+    "css/*.css"
+  ],
+
+  "fonts": [
+    {
+      "family": "Fantasque Sans Nerd Font R3BL",
+      "weight": 400,
+      "style": "normal",
+      "repo_source": "fonts/FantasqueSansNerdFontR3BL-Regular.woff2",
+      "css_fallback_url": "../fonts/FantasqueSansNerdFontR3BL-Regular.woff2",
+      "release_bundle": "FantasqueSansNerdFontR3BL-web.zip",
+      "system_source": "~/.local/share/fonts/FantasqueSansNerdFontR3BL/FantasqueSansNerdFontR3BL-Regular.ttf"
+    },
+    {
+      "family": "Fantasque Sans Nerd Font R3BL",
+      "weight": 700,
+      "style": "normal",
+      "repo_source": "fonts/FantasqueSansNerdFontR3BL-Bold.woff2",
+      "css_fallback_url": "../fonts/FantasqueSansNerdFontR3BL-Bold.woff2",
+      "release_bundle": "FantasqueSansNerdFontR3BL-web.zip",
+      "system_source": "~/.local/share/fonts/FantasqueSansNerdFontR3BL/FantasqueSansNerdFontR3BL-Bold.ttf"
+    },
+    {
+      "family": "Fantasque Sans Nerd Font R3BL",
+      "weight": 400,
+      "style": "italic",
+      "repo_source": "fonts/FantasqueSansNerdFontR3BL-Italic.woff2",
+      "css_fallback_url": "../fonts/FantasqueSansNerdFontR3BL-Italic.woff2",
+      "release_bundle": "FantasqueSansNerdFontR3BL-web.zip",
+      "system_source": "~/.local/share/fonts/FantasqueSansNerdFontR3BL/FantasqueSansNerdFontR3BL-Italic.ttf"
+    },
+    {
+      "family": "Fantasque Sans Nerd Font R3BL",
+      "weight": 700,
+      "style": "italic",
+      "repo_source": "fonts/FantasqueSansNerdFontR3BL-BoldItalic.woff2",
+      "css_fallback_url": "../fonts/FantasqueSansNerdFontR3BL-BoldItalic.woff2",
+      "release_bundle": "FantasqueSansNerdFontR3BL-web.zip",
+      "system_source": "~/.local/share/fonts/FantasqueSansNerdFontR3BL/FantasqueSansNerdFontR3BL-BoldItalic.ttf"
+    },
+    {
+      "family": "Departure Mono",
+      "weight": 400,
+      "style": "normal",
+      "repo_source": "fonts/DepartureMonoNerdFont-Regular.woff2",
+      "css_fallback_url": "../fonts/DepartureMonoNerdFont-Regular.woff2",
+      "release_bundle": "DepartureMonoNerdFont-web.zip",
+      "system_source": "~/.local/share/fonts/DepartureMonoNerdFont/DepartureMonoNerdFont-Regular.otf"
+    }
+  ]
+}

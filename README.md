@@ -9,6 +9,24 @@
 
 ## Fonts
 
+This site uses zero-flicker, render-blocking inline base64 WOFF2 subsets paired with
+strictly disjoint external full `.woff2` fallbacks, driven by
+[`fonts-manifest.jsonc`](fonts-manifest.jsonc).
+
+- **Normal content edits require no font build step:** `css/custom_fonts.css` and
+  `fonts/*.woff2` are committed statically (do **not** hand-edit `css/custom_fonts.css`).
+- **Build tooling is intentionally NOT committed in this repository:** Download the
+  canonical `build-web-fonts.py` script directly from the rolling `latest` release of
+  [`r3bl-org/r3bl-patched-fonts`](https://github.com/r3bl-org/r3bl-patched-fonts):
+  `https://github.com/r3bl-org/r3bl-patched-fonts/releases/latest/download/build-web-fonts.py`
+
+```bash
+curl -fsSL https://github.com/r3bl-org/r3bl-patched-fonts/releases/latest/download/build-web-fonts.py -o /tmp/build-web-fonts.py
+python3 /tmp/build-web-fonts.py --verify --strict   # verify committed CSS & site glyphs
+python3 /tmp/build-web-fonts.py --build             # rebuild css/custom_fonts.css from committed .woff2
+python3 /tmp/build-web-fonts.py --pull              # pull latest *-web.zip from GitHub Releases & rebuild
+```
+
 - [How to add custom fonts to any website](https://tinyurl.com/y22akkgb)
 - [Can I use... -> TTF/OTF font file format browser support](https://caniuse.com/#search=ttf)
 - [url() CSS function](https://tinyurl.com/yboxsvp6)
